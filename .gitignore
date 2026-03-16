@@ -1,0 +1,20 @@
+# OpenFOAM build files
+platforms/
+*.dep
+*.o
+*.so
+*.a
+
+# OpenFOAM lnInclude
+lnInclude
+
+# Compilation folders
+Make/linux*
+.opt/
+
+# Temporary files
+*~
+*.swp
+
+# Processor folders
+processor*
